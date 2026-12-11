@@ -1,3 +1,11 @@
+# Student Name:jeff almendarez
+# Course: CMP 131
+# Weeks: 13 and 14
+# Lab: 1
+# Assignment: Grocery List Manager
+# Date:
+12/11
+
 def main():
     # Getting our title
     print("====GROCERY LIST====")
